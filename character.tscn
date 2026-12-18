@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cwmofl0gtwb2p"]
+
+[ext_resource type="Texture2D" uid="uid://dsrw2qkce5m3h" path="res://images/sprite/forward_walk.png" id="1_glpr6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pjt0s"]
+atlas = ExtResource("1_glpr6")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wa5vi"]
+atlas = ExtResource("1_glpr6")
+region = Rect2(16, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wfnr8"]
+atlas = ExtResource("1_glpr6")
+region = Rect2(32, 0, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1crhd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pjt0s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wa5vi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wfnr8")
+}],
+"loop": 1,
+"name": &"forward_walk",
+"speed": 5.0
+}]
+
+[node name="character" type="Node2D" unique_id=1785544377]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1564737323]
+sprite_frames = SubResource("SpriteFrames_1crhd")
+animation = &"forward_walk"
+frame = 2
+frame_progress = 0.228623
