@@ -6,6 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://c44fnckggefjw" path="res://images/sprite/left_walk.png" id="2_wfnr8"]
 [ext_resource type="Texture2D" uid="uid://bit2abm8smd3s" path="res://images/sprite/right_walk.png" id="3_px5sl"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_px5sl"]
+radius = 19.0
+height = 98.0
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_x1sy7"]
 atlas = ExtResource("1_px5sl")
 region = Rect2(0, 0, 16, 32)
@@ -66,7 +70,7 @@ region = Rect2(32, 0, 16, 32)
 atlas = ExtResource("3_px5sl")
 region = Rect2(48, 0, 16, 32)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_1crhd"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_0qfo5"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -134,21 +138,15 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1crhd"]
-radius = 19.0
-height = 98.0
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=610837182]
 
-[node name="character" type="Node2D" unique_id=1785544377]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=306307436]
+position = Vector2(140, 131)
+shape = SubResource("CapsuleShape2D_px5sl")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1564737323]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=635382501]
 position = Vector2(140, 130)
 scale = Vector2(3, 3)
-sprite_frames = SubResource("SpriteFrames_1crhd")
+sprite_frames = SubResource("SpriteFrames_0qfo5")
 animation = &"right_walk"
-frame = 1
-frame_progress = 0.46881548
 script = ExtResource("2_pjt0s")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=312612198]
-position = Vector2(140, 131)
-shape = SubResource("CapsuleShape2D_1crhd")
